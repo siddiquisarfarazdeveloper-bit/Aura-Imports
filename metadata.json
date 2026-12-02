@@ -1,0 +1,8 @@
+{
+  "name": "AURA IMPORTS",
+  "description": "Luxury clothing and heritage couture storefront featuring tailored menswear, silk womenswear, ethnic ensembles, and artisanal accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
